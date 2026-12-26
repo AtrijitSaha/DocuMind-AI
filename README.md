@@ -62,3 +62,7 @@ python -m streamlit run app.py
 - AI answers and citations should be verified.
 - Gemini API access requires an internet connection.
 - Retrieved passages are sent to Google for answer generation.
+
+## Application Demo
+
+![DocuMind AI Chat Interface](screenshots/chat.png)
