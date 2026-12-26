@@ -66,3 +66,7 @@ python -m streamlit run app.py
 ## Application Demo
 
 ![DocuMind AI Chat Interface](screenshots/chat.png)
+
+
+
+![DocuMind AI Chat Interface](screenshots/top.png)
